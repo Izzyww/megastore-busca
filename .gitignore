@@ -1,3 +1,8 @@
 /target
 **/*.rs.bk
 *.pdb
+
+# arquivos do editor (nao vao pro repo)
+.cursor/
+.cursorrules
+AGENTS.md
