@@ -1,0 +1,20 @@
+[package]
+name = "megastore-busca"
+version = "0.1.0"
+edition = "2021"
+authors = ["MegaStore Case Study"]
+description = "Sistema de busca otimizado para catalogo de produtos usando HashMap"
+readme = "README.md"
+license = "MIT"
+
+[[bin]]
+name = "megastore-busca"
+path = "src/main.rs"
+
+[lib]
+name = "megastore_busca"
+path = "src/lib.rs"
+
+[dependencies]
+
+[dev-dependencies]
